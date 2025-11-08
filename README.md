@@ -4,7 +4,7 @@ I'm a Cloud Engineer with a Master's in Software Engineering.
 
 You'll find some of my projects in my repositories.
 
-- 📚 Go engineer.
+- 📚 Distributed Systems Engineer. Go developer.
 - 🖥️ I'm always eager to contribute to open source projects!
 - 🔨 Building distributed systems and the future of Cloud Computing and AI.
 
@@ -20,7 +20,4 @@ I use a wide range of technologies on my projects, including:
   <img src="https://github.com/devicons/devicon/blob/master/icons/terraform/terraform-original-wordmark.svg" title="Terraform" alt="Terraform" width="40" height="40"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-original-wordmark.svg" title="Docker" alt="Docker" width="40" height="40"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/grafana/grafana-original-wordmark.svg" title="Grafana" alt="Grafana" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/postgresql/postgresql-original-wordmark.svg" title="Postgresql" alt="Postgresql" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/redis/redis-original-wordmark.svg" title="Redis" alt="Redis" width="40" height="40"/>&nbsp;
-
 </div>
